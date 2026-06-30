@@ -116,6 +116,5 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 ## Technical Details 
 - **Database:** PostgreSQL
 --**Dataset:** CONTOSO
-- **Analysis Tools:** PostgreSQL 
+- **Analysis Tools:** PostgreSQL, VS code, DBeaver, Pg Admin
 - **Visualization:** Google Gemini
---**Code Editor:** VScode, DBeaver
