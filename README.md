@@ -44,6 +44,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 
 **Visualization:**
+
 <img src="Images/2_cohort_analysis.png" alt="cohort_analysis" style="width:50%; height: auto;">
 
 .. **Key Findings:**
